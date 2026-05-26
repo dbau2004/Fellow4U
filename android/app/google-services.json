@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014981817197",
+    "project_id": "fellow4u-ab43a",
+    "storage_bucket": "fellow4u-ab43a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014981817197:android:4ff64286115c4376a2a064",
+        "android_client_info": {
+          "package_name": "com.example.fe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUU_zEtuD9xDxhW8Vcj8bKh4eBzpYh4xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
